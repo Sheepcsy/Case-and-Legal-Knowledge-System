@@ -1,0 +1,11 @@
+llm_api.txt
+embedding_api.txt
+.env*
+backend/data/phase8-*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.sqlite*
+!backend/data/pilot.sqlite3
+!backend/data/qwen_semantic_index.sqlite3

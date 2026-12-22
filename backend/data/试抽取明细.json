@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "2b458b4d3c22867ce655baaebe6939324087dfa78e0adc8e41857c825b399d8c",
+    "case_number": "25-4029",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉案件，文书详述了跨州盗车团伙的具体行为事实（克隆钥匙、篡改VIN、伪造产权证、经拆车厂处理45辆车价值超310万美元）及量刑依据，可用于案例学习。",
+    "title": "经营拆车场及跨州运输被盗车辆共谋案",
+    "category": "盗抢侵财类",
+    "summary": "被告参与跨州盗车团伙，负责移除并替换被盗车辆识别号，向他人提供伪造识别号和产权证，共经手45辆车、价值逾310万美元。被告认罪，法院认定量刑指南区间为33至41个月，但认为未充分反映犯罪规模与严重性，向上偏离判处63个月监禁，上诉法院认定未滥用裁量权，维持原判。",
+    "mo_description": "团伙克隆车钥匙盗车，被告移除被盗车辆识别号并替换为伪造识别号，向他人提供伪造识别号和产权证，车辆经拆车场转售。",
+    "mo_tags": [
+      "克隆车钥匙盗车",
+      "移除并替换车辆识别号",
+      "经拆车场转售被盗车辆"
+    ],
+    "evidence": [],
+    "refs": {
+      "mo_description": {
+        "start": 1383,
+        "end": 1499,
+        "quote": "The thieves cloned keys to vehicles, stole them,\nretagged them with fraudulent Vehicle Identification Numbers (VINs)"
+      },
+      "mo_tags": [
+        {
+          "start": 1383,
+          "end": 1418,
+          "quote": "The thieves cloned keys to vehicles"
+        },
+        {
+          "start": 1597,
+          "end": 1670,
+          "quote": "removing the VINs on\nstolen vehicles, replacing them with fraudulent VINs"
+        },
+        {
+          "start": 1825,
+          "end": 1896,
+          "quote": "funneled 45 vehicles\ntotaling over $3.1 million through their chop shop"
+        }
+      ],
+      "evidence": []
+    },
+    "unmatched": 1,
+    "review": [
+      "已剔除 1 项未匹配引用"
+    ]
+  },
+  {
+    "id": "fa24b920acb18b7b20693ba632d27fa2e38d598f3eed297eb011f4183100cbc9",
+    "case_number": "2:23-cv-00250",
+    "date": "2026-12-14",
+    "decision": "非刑事",
+    "reason": "本案是数据泄露集体民事诉讼中关于原告资格的程序裁定，属民事案件，不涉及刑事或少年违法事实。",
+    "review": []
+  },
+  {
+    "id": "59f43b54c3a7c4b13317516721e4690e67b2b0620f957474d6d51186ad1c9aa0",
+    "case_number": "Ind No. 01363/21 73109/22|Appeal No. 7707|Case No. 2024-06346|",
+    "date": "2026-12-15",
+    "decision": "无有效案情",
+    "reason": "该文书仅为上诉裁定，确认原判并认定量刑不过重，未载明任何具体犯罪行为事实或证据经过。",
+    "review": []
+  },
+  {
+    "id": "2ec88aef8b6de356623e74536ce33bcd5fa6d1d520e98e1b51c08f6a10fb4ebf",
+    "case_number": "1-24-0931",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉案件，详细记载了持刀伤人行为、证人证言、监控录像及自首防卫争议等具体事实与证据经过，可用于案例学习。",
+    "title": "持美工刀刺伤他人加重殴打案",
+    "category": "暴力犯罪类",
+    "summary": "被告在停车场与被害人发生争执后，持美工刀多次刺伤被害人面部、颈部及躯干，致其大量失血并昏迷。被告主张正当防卫，法院认定其系先动手一方且使用武力并非必要，驳回上诉，维持加重殴打罪定罪及五年监禁判决。",
+    "mo_description": "被告与被害人争执后，在被害人转身离开时从背后持美工刀多次刺其面部、颈部及躯干。",
+    "mo_tags": [
+      "从背后持刀刺击",
+      "多次刺击面部颈部躯干"
+    ],
+    "evidence": [
+      "现场提取的橙色美工刀，被害人指认为刺伤其的凶器",
+      "家得宝停车场监控录像，仅拍到冲突部分过程",
+      "被害人证言，称被告从背后持刀刺击，但承认事后用卷尺击打被告",
+      "目击证人证言，称看到被告持美工刀割伤被害人，但未看到冲突起始阶段",
+      "被告供述，承认使用美工刀刺伤被害人，但称系自卫"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 20635,
+        "end": 20699,
+        "quote": "defendant attacked the victim from behind and began stabbing him"
+      },
+      "mo_tags": [
+        {
+          "start": 20635,
+          "end": 20676,
+          "quote": "defendant attacked the victim from behind"
+        },
+        {
+          "start": 20681,
+          "end": 20699,
+          "quote": "began stabbing him"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1837,
+          "end": 1875,
+          "quote": "recovered an orange “box cutter” knife"
+        },
+        {
+          "start": 2362,
+          "end": 2414,
+          "quote": "surveillance footage from the Home Depot parking lot"
+        },
+        {
+          "start": 4562,
+          "end": 4638,
+          "quote": "defendant grabbed him from behind and began cutting him in the face\nand neck"
+        },
+        {
+          "start": 8227,
+          "end": 8296,
+          "quote": "defendant used a box cutter to cut “different parts of Oscar’s\nbody.”"
+        },
+        {
+          "start": 2663,
+          "end": 2718,
+          "quote": "defendant admitted using the box cutter to stab Vergara"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "8830634935282dc757bbcee9b5da1bc2083d9a862a29217aa53b2903f7c794fc",
+    "case_number": "B346372",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为少年违法案件，包含商店盗窃的具体行为事实、监控证据及证人证言经过，可用于案例学习。",
+    "title": "未成年人商店结伙盗窃案",
+    "category": "盗抢侵财类",
+    "summary": "被告与同伴在商店内快速挑选商品并交给同伴，同伴取走背包、另一人取走两只手提包，众人一同跑出商店，所盗物品价值约1700美元。少年法院认定被告作为帮助犯构成重大盗窃，宣告其为受监护未成年人并命令适当安置；上诉法院认为证据充分，维持原判。",
+    "mo_description": "被告在商店内不看价格和尺码快速挑选商品并交给同伴，同伴取走背包、另一人取走手提包，众人一同跑出商店。",
+    "mo_tags": [
+      "快速挑选商品不看价格尺码",
+      "将商品交给同伴",
+      "结伙取走商品后一同跑出商店"
+    ],
+    "evidence": [
+      "资产保护经理证言：被告快速挑选商品并交给同伴，众人一同跑出商店。",
+      "监控录像照片：显示被告等人在西出口附近，即将离开商店。",
+      "保安人员证言：照片显示众人正走向西出口，就在离开前。",
+      "资产保护经理证言：被告可能充当望风者。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1254,
+        "end": 1393,
+        "quote": "appellant quickly selecting items without looking at\ntheir price or size, pulling items off the hanger, and handing\nthem to his male friend"
+      },
+      "mo_tags": [
+        {
+          "start": 1264,
+          "end": 1326,
+          "quote": "quickly selecting items without looking at\ntheir price or size"
+        },
+        {
+          "start": 1362,
+          "end": 1393,
+          "quote": "handing\nthem to his male friend"
+        },
+        {
+          "start": 1520,
+          "end": 1549,
+          "quote": "they all ran out at top speed"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1243,
+          "end": 1394,
+          "quote": "Raymer saw appellant quickly selecting items without looking at\ntheir price or size, pulling items off the hanger, and handing\nthem to his male friend."
+        },
+        {
+          "start": 1761,
+          "end": 1817,
+          "quote": "Exhibit 2 showed three\nindividuals, including appellant."
+        },
+        {
+          "start": 2052,
+          "end": 2151,
+          "quote": "Exhibit 2 showed the individuals walking\ntoward the west exit “right before” they exited the store."
+        },
+        {
+          "start": 1552,
+          "end": 1602,
+          "quote": "Raymer\nbelieved appellant was acting as a lookout."
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "a783e571018c7d26ac85e8ff0cd2c3559afc17b114d2a50aba697088c8114c4b",
+    "case_number": "1574 WDA 2025",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "该文书为刑事上诉判决，涉及经营拆车厂、篡改车辆识别码、盗窃及收赃等具体犯罪事实与量刑、赔偿争议，可用于案例学习。",
+    "title": "经营拆车场及盗窃车辆发动机案",
+    "category": "盗抢侵财类",
+    "summary": "被告因经营拆车场、篡改车辆识别码、处置篡改识别码车辆、盗窃及收受赃物被定罪。本次上诉仅涉赔偿金合法性，法院认定赔偿不受盗窃罪等级限制，维持原判。",
+    "mo_description": "被告经营拆车场，篡改车辆识别码，处置识别码被篡改的车辆，并盗窃、收受赃物。",
+    "mo_tags": [
+      "经营拆车场",
+      "篡改车辆识别码",
+      "处置篡改识别码车辆",
+      "盗窃",
+      "收受赃物"
+    ],
+    "evidence": [
+      "受害人代表证言及联邦证据A，证明受害人因被告犯罪行为直接损失15,128.06美元。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 972,
+        "end": 1127,
+        "quote": "operating a chop shop, alteration of a vehicle’s VIN, disposition of a vehicle\nwith an altered VIN, theft by unlawful taking, and receiving stolen property"
+      },
+      "mo_tags": [
+        {
+          "start": 972,
+          "end": 993,
+          "quote": "operating a chop shop"
+        },
+        {
+          "start": 995,
+          "end": 1024,
+          "quote": "alteration of a vehicle’s VIN"
+        },
+        {
+          "start": 1026,
+          "end": 1070,
+          "quote": "disposition of a vehicle\nwith an altered VIN"
+        },
+        {
+          "start": 1072,
+          "end": 1096,
+          "quote": "theft by unlawful taking"
+        },
+        {
+          "start": 1102,
+          "end": 1127,
+          "quote": "receiving stolen property"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 15421,
+          "end": 15553,
+          "quote": "the testimony of the victim’s representative and\nCommonwealth’s Exhibit A established that the victim sustained losses of\n$15,128.06"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "18b32c9175e5951596454b93efd85e296a99fd6c5899f012d945960eafd933a8",
+    "case_number": "375773",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉案件，包含被告切割储物间墙壁盗窃的具体行为事实及监控证据经过，可用于案例学习。",
+    "title": "凿墙侵入相邻储物间盗窃案",
+    "category": "盗抢侵财类",
+    "summary": "被告凿开与自有储物间相邻的隔墙，进入被害人储物间窃取财物，与妻子共同搬运至租用货车。被告认罪，原判量刑后上诉，法院认定量刑变量评分部分有误，撤销原判发回重新量刑。",
+    "mo_description": "被告夜间独自到自有储物间，持电钻凿开与相邻储物间共用的隔墙，将被害人财物装入遮盖推车搬上租用货车，后与妻子再次搬运。",
+    "mo_tags": [
+      "凿开相邻隔墙",
+      "租用货车运走财物"
+    ],
+    "evidence": [
+      "监控录像显示被告多次进入其储物间，夜间独自持电钻并推遮盖推车装车。",
+      "监控显示被告与妻子用遮盖推车搬运，遮盖滑落露出被害人财物。",
+      "监控显示被告与妻子搬运与失窃电子琴键盘尺寸相符的物品。",
+      "被害人陈述其储物间隔墙被凿开后又用螺丝复原，物品散乱且有缺失。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1167,
+        "end": 1275,
+        "quote": "cut—then “screwed back together”—a three-by-four-foot hole in the\nwall her unit shared with the one adjacent"
+      },
+      "mo_tags": [
+        {
+          "start": 1167,
+          "end": 1237,
+          "quote": "cut—then “screwed back together”—a three-by-four-foot hole in the\nwall"
+        },
+        {
+          "start": 1754,
+          "end": 1768,
+          "quote": "a U-Haul truck"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1429,
+          "end": 1523,
+          "quote": "Surveillance video from the storage facility showed defendant entering his unit multiple\ntimes"
+        },
+        {
+          "start": 1932,
+          "end": 2024,
+          "quote": "the covering moved and revealed an item that the victim later identified as\nbelonging to her"
+        },
+        {
+          "start": 2079,
+          "end": 2187,
+          "quote": "an object that matched\nthe dimensions of an electronic piano keyboard missing from the victim’s storage unit"
+        },
+        {
+          "start": 1155,
+          "end": 1237,
+          "quote": "someone had cut—then “screwed back together”—a three-by-four-foot hole in the\nwall"
+        }
+      ]
+    },
+    "unmatched": 2,
+    "review": [
+      "已剔除 2 项未匹配引用"
+    ]
+  },
+  {
+    "id": "c934c78ed19214e54a593f39ba8689809b056dba95bc6eaad726c06420597df5",
+    "case_number": "375583",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "该文书为刑事上诉判决，详细叙述了持枪抢劫的具体行为事实、监控视频证据及证人证言经过，可用于案例学习。",
+    "title": "持枪抢劫案",
+    "category": "盗抢侵财类",
+    "summary": "被告在加油站持枪指向被害人，索要财物并取走两部手机、车钥匙、平板电脑及现金，随后乘车逃离。一审法官审判认定持枪抢劫罪成立；上诉法院认为采纳被告前科证据属明显错误，但未影响裁判结果，维持原判。",
+    "mo_description": "被告从同伙车内进入被害人车内，持枪指向被害人，索要并取走其口袋内手机、车钥匙、平板电脑和现金，随后返回同伙车辆逃离。",
+    "mo_tags": [
+      "持枪指向被害人",
+      "索要财物",
+      "取走口袋内财物",
+      "乘车逃离"
+    ],
+    "evidence": [
+      "被害人证言：被告持枪索要并取走其口袋内财物",
+      "加油站监控录像：显示被告进入并离开被害人车辆",
+      "监控截图：被害人指认被告手中及口袋中的枪支",
+      "被害人证言：被告与同伙驾车离开时大笑"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1813,
+        "end": 1920,
+        "quote": "defendant pointed a handgun at Latimer, said “give me everything,” and took what Latimer had in\nhis pockets"
+      },
+      "mo_tags": [
+        {
+          "start": 1823,
+          "end": 1851,
+          "quote": "pointed a handgun at Latimer"
+        },
+        {
+          "start": 1853,
+          "end": 1879,
+          "quote": "said “give me everything,”"
+        },
+        {
+          "start": 1884,
+          "end": 1920,
+          "quote": "took what Latimer had in\nhis pockets"
+        },
+        {
+          "start": 2042,
+          "end": 2063,
+          "quote": "they quickly sped off"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 2654,
+          "end": 2733,
+          "quote": "Latimer identified defendant as the individual entering and exiting his\nvehicle"
+        },
+        {
+          "start": 2438,
+          "end": 2507,
+          "quote": "Surveillance cameras at the gas station recorded much of the incident"
+        },
+        {
+          "start": 2954,
+          "end": 3031,
+          "quote": "Latimer identified the gun that was used to rob him in\ndefendant’s possession"
+        },
+        {
+          "start": 2087,
+          "end": 2128,
+          "quote": "both men were\nlaughing as they drove away"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "33ad6b55a967cddadd59b1199ee5de9857ef6dafed796038be785bf3020f6839",
+    "case_number": "366046",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，详述了搜查令执行、查获毒品枪支及手机证据、专家称重证言等具体事实与证据经过，可用于案例学习。",
+    "title": "持有毒品意图贩卖及重罪犯持有枪支弹药案",
+    "category": "毒品犯罪类",
+    "summary": "警方持搜查令搜查一处住宅，查获疑似芬太尼、可卡因、甲基苯丙胺、两支手枪、多部手机、压药机及电子秤等物。被告经陪审团审判被认定持有意图贩卖大量芬太尼、甲基苯丙胺及可卡因，并构成重罪犯持有枪支、重罪犯持有弹药及三项重罪持枪罪。上诉法院认为原审法院未就辩护律师未调查同案被告一事举行证据听证属滥用裁量权，且依MCL 333.7413将量刑指南下限加倍属法律错误，故撤销原判刑罚并发回重新量刑，同时发回就律师无效辩护主张举行Ginther听证。",
+    "mo_description": "警方搜查住宅查获疑似芬太尼、可卡因、甲基苯丙胺、两支手枪、多部手机、压药机及电子秤；被告手机内短信和照片显示用于毒品销售。",
+    "mo_tags": [
+      "持有毒品",
+      "意图贩卖毒品",
+      "持有枪支弹药",
+      "手机联络销售毒品"
+    ],
+    "evidence": [
+      "搜查中查获的疑似芬太尼、可卡因、甲基苯丙胺、两支手枪、多部手机、压药机及电子秤",
+      "被告两部手机内的短信和照片，显示其手机被用于毒品销售",
+      "州警法医证言：经分析，芬太尼样本总重约450.85克，置信度99.7%",
+      "同案被告事后宣誓书称被告不知屋内毒品销售，但未在庭上作证且可信度未经质证"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 3140,
+        "end": 3276,
+        "quote": "found suspected fentanyl, suspected cocaine, suspected methamphetamine, two handguns,\nmultiple cell phones, drug presses, digital scales"
+      },
+      "mo_tags": [
+        {
+          "start": 3140,
+          "end": 3164,
+          "quote": "found suspected fentanyl"
+        },
+        {
+          "start": 3166,
+          "end": 3183,
+          "quote": "suspected cocaine"
+        },
+        {
+          "start": 3212,
+          "end": 3224,
+          "quote": "two handguns"
+        },
+        {
+          "start": 3393,
+          "end": 3479,
+          "quote": "various texts and photographs\nindicated that his phones were used in the sale of drugs"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 3140,
+          "end": 3276,
+          "quote": "found suspected fentanyl, suspected cocaine, suspected methamphetamine, two handguns,\nmultiple cell phones, drug presses, digital scales"
+        },
+        {
+          "start": 3393,
+          "end": 3479,
+          "quote": "various texts and photographs\nindicated that his phones were used in the sale of drugs"
+        },
+        {
+          "start": 4056,
+          "end": 4149,
+          "quote": "the total weight of fentanyl samples\nwas within 0.32 grams of the measured 450.85 grams total"
+        },
+        {
+          "start": 12041,
+          "end": 12105,
+          "quote": "defendant had\nno knowledge of the sale of drugs within the house"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": [
+      "核对涉枪主类"
+    ]
+  },
+  {
+    "id": "494e6f874c1d30d645c50da11116fe8ad531611b656f87fb319ec684b71503cc",
+    "case_number": "369703",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉案件，详细记载了性侵指控的具体行为事实、证人证言及证据经过，可用于案例学习。",
+    "title": "对未成年人实施二级性犯罪案",
+    "category": "性犯罪类",
+    "summary": "被告被控在家庭聚会期间对一名约四岁女童实施口交行为，陪审团认定一级性犯罪不成立、二级性犯罪成立，判处2至15年监禁。上诉法院认为证据可能足以支持定罪，但辩护律师未对另一州事件相关邮件提出传闻异议、主动引出该事件证言且未请求限制性指示，亦未对讯问人员为被害人可信度背书的陈述提出异议，存在无效辩护并造成 prejudice，故撤销定罪并发回重审。",
+    "mo_description": "被告在家庭聚会时与女童单独进入卧室，要求女童为其口交，女童将其阴茎部分含入口中；被告随后整理衣物离开。",
+    "mo_tags": [
+      "要求女童口交",
+      "阴茎部分进入口腔",
+      "单独进入卧室"
+    ],
+    "evidence": [
+      "女童证言：被告要求其口交，其将被告阴茎部分含入口中。",
+      "女童父亲证言：在另一州地下室见被告仰卧床上，女童跨坐其骨盆，被告双手放在女童髋部。",
+      "被告接受警方讯问的录音：被告承认曾“不适当”触碰被害人，但未说明地点和方式。",
+      "女童父亲与被告父亲的邮件往来：内容涉及另一州事件，属庭外陈述，被认定传闻。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 2670,
+        "end": 2755,
+        "quote": "defendant asked her to suck his penis, and she placed his penis partly into her\nmouth"
+      },
+      "mo_tags": [
+        {
+          "start": 2680,
+          "end": 2707,
+          "quote": "asked her to suck his penis"
+        },
+        {
+          "start": 2717,
+          "end": 2755,
+          "quote": "placed his penis partly into her\nmouth"
+        },
+        {
+          "start": 2515,
+          "end": 2538,
+          "quote": "entered a bedroom alone"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 2670,
+          "end": 2755,
+          "quote": "defendant asked her to suck his penis, and she placed his penis partly into her\nmouth"
+        },
+        {
+          "start": 3700,
+          "end": 3784,
+          "quote": "the victim\nstraddling defendant’s pelvis, and defendant’s hands on the victim’s hips"
+        },
+        {
+          "start": 1710,
+          "end": 1798,
+          "quote": "defendant admitted that he touched the victim\n“inappropriately” when he was 17 years old"
+        },
+        {
+          "start": 17432,
+          "end": 17505,
+          "quote": "The email exchange was hearsay because it was the out-of-court statements"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "beffbf8bcc1c7b1386289123a9b402c3b1fbffe2203541ad97642722b81f5373",
+    "case_number": "1-25-1999",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为抢劫罪刑事上诉判决，包含店员证言、监控视频、威胁言语等具体行为与证据经过，可用于案例学习。",
+    "title": "商店盗窃啤酒并威胁刺伤他人构成抢劫案",
+    "category": "盗抢侵财类",
+    "summary": "被告与同案被告在商店未付款取走啤酒，被告对店员及店内顾客称若报警就刺伤对方，随后携啤酒离开。一审认定抢劫罪成立并判处三年监禁，被告上诉主张未证明即时使用武力威胁且法院依据未提出的共同责任理论定罪。上诉法院认为证人证言足以证明威胁，维持抢劫定罪。",
+    "mo_description": "被告与同案被告在商店未付款取走啤酒，被告对店员及顾客称若报警就刺伤对方，随后携啤酒离开。",
+    "mo_tags": [
+      "未付款取走商品",
+      "口头威胁刺伤",
+      "威胁阻止报警"
+    ],
+    "evidence": [
+      "店员证言：被告看着他说若报警就刺伤他，并称向店内多人宣布。",
+      "监控录像：显示二人两次携啤酒离开商店，但未拍到被告与店员的互动。",
+      "收据：显示被取走啤酒价值163.64美元。",
+      "警察证言：在商店附近逮捕二人，追回啤酒但未发现武器。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 2382,
+        "end": 2520,
+        "quote": "Defendant “began making threats saying that general statement to the people in the store\nsaying, ‘I’ll stab you if you call the police.’ ”"
+      },
+      "mo_tags": [
+        {
+          "start": 1845,
+          "end": 1892,
+          "quote": "leaving the store carrying cases of Modelo beer"
+        },
+        {
+          "start": 2479,
+          "end": 2518,
+          "quote": "‘I’ll stab you if you call the police.’"
+        },
+        {
+          "start": 2557,
+          "end": 2600,
+          "quote": "threatened to\nstab anyone who called police"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 8747,
+          "end": 8897,
+          "quote": "Wiggins testified that as defendant was leaving Walgreens with the stolen beer, he looked\nat Wiggins and said, “I’ll stab you if you call the police.”"
+        },
+        {
+          "start": 4352,
+          "end": 4438,
+          "quote": "The surveillance video does not depict any\ninteractions between defendant and Wiggins."
+        },
+        {
+          "start": 3442,
+          "end": 3586,
+          "quote": "a receipt that he “printed up for the police officers showing the amount\nof beer, the total of the beer that was taken,” which was worth $163.64"
+        },
+        {
+          "start": 4762,
+          "end": 4817,
+          "quote": "Officers recovered cases of Modelo beer but no weapons."
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "ce99a576ea0479e1ae84af122882285aa202138812524e5bdb91d8ac20565c41",
+    "case_number": "369 MDA 2026",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，涉及第三次酒驾定罪及非法量刑的具体事实与法律分析，可用于案例学习。",
+    "title": "第三次酒驾定罪后非法判处中间惩罚案",
+    "category": "道路交通犯罪类",
+    "summary": "被告第三次因酒后驾驶被定罪，一审法院判处五年中间惩罚并附加不存在的第二项罪名刑期。上诉法院认定中间惩罚已非法定量刑选项，且被告仅被指控一项罪名，故撤销原判发回重新量刑。",
+    "mo_description": "被告第三次因酒后驾驶被定罪，一审法院对其判处中间惩罚并附加不存在的第二项罪名刑期。",
+    "mo_tags": [
+      "酒后驾驶",
+      "第三次酒驾定罪"
+    ],
+    "evidence": [],
+    "refs": {
+      "mo_description": {
+        "start": 753,
+        "end": 847,
+        "quote": "following her third conviction\nof driving under the influence of alcohol (DUI) (third offense)"
+      },
+      "mo_tags": [
+        {
+          "start": 787,
+          "end": 825,
+          "quote": "driving under the influence of alcohol"
+        },
+        {
+          "start": 767,
+          "end": 825,
+          "quote": "third conviction\nof driving under the influence of alcohol"
+        }
+      ],
+      "evidence": []
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "028e4236ce96394c8ecf1aac7d72af8303d4033401f3959b493be30face5e59a",
+    "case_number": "A174214",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，详述警方监视、逮捕经过、查获毒品数量与包装及专家证言等具体事实与证据，可用于案例学习。",
+    "title": "持有毒品意图贩卖案",
+    "category": "毒品犯罪类",
+    "summary": "被告被控持有芬太尼和甲基苯丙胺意图贩卖。陪审团认定两项罪名成立，并认定被告在缓刑或假释期间犯罪。法院判处缓刑两年。被告上诉主张警方专家就罪责发表意见，上诉法院认定专家证言可采，维持原判。",
+    "mo_description": "被告在毒品交易高发区蹲伏于停放车辆旁，向持钱男子取出装有白色物质的塑料袋并收钱，随后拧紧袋口放回外套口袋；警察接近时逃跑，被捕时双手各持一袋分装毒品。",
+    "mo_tags": [
+      "蹲伏于车辆旁",
+      "取出塑料袋并收钱",
+      "拧紧袋口放回口袋",
+      "警察接近时逃跑"
+    ],
+    "evidence": [
+      "警员证言：目击被告与持钱男子接触并收钱，但视线受阻未见交付毒品。",
+      "监控录像：显示该男子离开时手中似有白色物质。",
+      "查获物证：两袋共99小包疑似毒品，分别为芬太尼和甲基苯丙胺。",
+      "警员证言：被告被捕时双手各持一袋疑似毒品，身上有66美元现金。",
+      "专家证言：基于数量、分装、无吸毒器具等综合情况，认为被告持有毒品意图贩卖。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1952,
+        "end": 1987,
+        "quote": "crouching down next to a parked car"
+      },
+      "mo_tags": [
+        {
+          "start": 1952,
+          "end": 1987,
+          "quote": "crouching down next to a parked car"
+        },
+        {
+          "start": 2084,
+          "end": 2175,
+          "quote": "retrieved a clear plastic bag containing a white substance and the man\nhanded him the money"
+        },
+        {
+          "start": 2402,
+          "end": 2482,
+          "quote": "twisted the top of the plastic bag before\nreturning the bag to his jacket pocket"
+        },
+        {
+          "start": 2797,
+          "end": 2830,
+          "quote": "Defendant reacted by running away"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 2177,
+          "end": 2265,
+          "quote": "The officer did not see defendant hand anything to\nthe man because his view was blocked."
+        },
+        {
+          "start": 2291,
+          "end": 2390,
+          "quote": "a recording\nthat showed the man walking away with what appeared to be a white\nsubstance in his hand"
+        },
+        {
+          "start": 3302,
+          "end": 3382,
+          "quote": "One of the plastic bags seized\nfrom defendant contained 64 dime bags of fentanyl"
+        },
+        {
+          "start": 2895,
+          "end": 2961,
+          "quote": "finding him\nwith bags containing suspected narcotics in both hands"
+        },
+        {
+          "start": 5806,
+          "end": 5907,
+          "quote": "defendant possessed the numerous bags of\nfentanyl and methamphetamine for the purpose of selling them"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "ce56a82a74a5e2cc8ee27206889f75c5537a75591e1d5e5d877b48d85209a607",
+    "case_number": "Ind No. 01418/21|01418/21|Appeal No. 7716|Case No. 2025-05260|",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，包含监控录像、毒品枪支查获及逮捕经过等具体事实与证据认定，可用于案例学习。",
+    "title": "非法持有武器与毒品及拒捕案",
+    "category": "危害公共安全类",
+    "summary": "被告经陪审团审判被认定两项二级非法持有武器罪、一级非法持有管制物质罪、两项三级非法持有管制物质罪、四级非法持有管制物质罪及拒捕罪，判处合计九年监禁。上诉法院认定证据充分、判决不违背证据权重，驳回上诉并维持原判。",
+    "mo_description": "被告将装有枪支和毒品的旅行袋放在餐馆柜台下后离开，次日被警方认出并逮捕，期间拒捕。",
+    "mo_tags": [
+      "将装有枪支毒品的旅行袋置于餐馆柜台下",
+      "拒捕"
+    ],
+    "evidence": [
+      "监控视频显示被告携带旅行袋并将其留在餐馆柜台下，后袋内查获枪支和毒品",
+      "警方在餐馆监控中观察到被告携带蓝色旅行袋及特征衣着，次日据此认出并逮捕",
+      "从旅行袋及被告身上查获的手机中提取的数据，由检方计算机取证分析师作证",
+      "从两部手机中提取的显示查获秤具的照片，经涂改去除疑似毒品及重量显示"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1470,
+        "end": 1634,
+        "quote": "depicted defendant carrying a duffel bag and leaving it under a counter in the restaurant, where it was later recovered and found to contain a firearm and narcotics"
+      },
+      "mo_tags": [
+        {
+          "start": 1515,
+          "end": 1559,
+          "quote": "leaving it under a counter in the restaurant"
+        },
+        {
+          "start": 1124,
+          "end": 1140,
+          "quote": "resisting arrest"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1424,
+          "end": 1635,
+          "quote": "The evidence, including a surveillance video, depicted defendant carrying a duffel bag and leaving it under a counter in the restaurant, where it was later recovered and found to contain a firearm and narcotics."
+        },
+        {
+          "start": 3264,
+          "end": 3437,
+          "quote": "the officers saw defendant jogging towards the restaurant the next morning, wearing the same clothing, they immediately recognized him as the man from the surveillance video"
+        },
+        {
+          "start": 4962,
+          "end": 5040,
+          "quote": "the testimony of the People's computer forensic analyst who extracted the data"
+        },
+        {
+          "start": 6900,
+          "end": 7079,
+          "quote": "photographs extracted from both the cell phone recovered from the duffel bag and the cell phone recovered from defendant's person depicting the scale recovered from the duffel bag"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": [
+      "核对涉枪主类"
+    ]
+  },
+  {
+    "id": "e2fc7aaf44d0a364f0f717f227f32bc84b8fd5f94c61489016ec5950db6fa17b",
+    "case_number": "Ind No. 71093/21|71093/21|Appeal No. 7715|Case No. 2023-03545|",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，包含监控录像、目击证言、动机及罪责意识等具体证据经过，可用于案例学习。",
+    "title": "枪击致伤及非法持枪案",
+    "category": "暴力犯罪类",
+    "summary": "被告被控在被害人公寓楼内开枪致其受伤，陪审团依间接证据认定其为枪手，判处二级谋杀未遂、一级袭击及二级非法持有武器罪，合并刑期15年；上诉法院认定证据充分、保护令适当，维持原判。",
+    "mo_description": "被告进入被害人公寓楼，乘电梯上楼，开枪射击后立即离开大楼。",
+    "mo_tags": [
+      "进入被害人公寓楼",
+      "乘电梯上楼",
+      "开枪射击",
+      "射击后离开大楼"
+    ],
+    "evidence": [
+      "监控录像及目击证言显示被告案发前进入公寓楼、乘电梯上楼，案发后立即离开。",
+      "检方提交被告动机及表明其意识到罪责的证据，但均为间接证据。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1401,
+        "end": 1580,
+        "quote": "defendant entered the victim's apartment building shortly before the shooting, ascended toward the victim's floor in the elevator, and then left the building immediately afterward"
+      },
+      "mo_tags": [
+        {
+          "start": 1411,
+          "end": 1450,
+          "quote": "entered the victim's apartment building"
+        },
+        {
+          "start": 1480,
+          "end": 1530,
+          "quote": "ascended toward the victim's floor in the elevator"
+        },
+        {
+          "start": 3307,
+          "end": 3322,
+          "quote": "shot the victim"
+        },
+        {
+          "start": 1541,
+          "end": 1580,
+          "quote": "left the building immediately afterward"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1340,
+          "end": 1478,
+          "quote": "Surveillance footage and eyewitness testimony establish that defendant entered the victim's apartment building shortly before the shooting"
+        },
+        {
+          "start": 1632,
+          "end": 1746,
+          "quote": "the People presented evidence of defendant's motive and significant evidence of defendant's consciousness of guilt"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": [
+      "核对涉枪主类"
+    ]
+  },
+  {
+    "id": "bdabaee20516117ca31f10260b06f683898407ea115c5172550a7dec96bc2412",
+    "case_number": "DA 25-0303",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，详细记载了跟踪骚扰的具体行为事实、短信证据、警方调查经过及量刑与赔偿争议，可用于案例学习。",
+    "title": "跟踪骚扰及违反保护令案",
+    "category": "其他犯罪类",
+    "summary": "被告在婚姻纠纷期间使用多个伪造号码向妻子发送约1500条含性暴力威胁的短信，并在保护令生效后通过电话、短信及第三人联系受保护的女儿，构成跟踪骚扰及违反保护令。法院部分维持赔偿令，但就39年安保服务期限发回补充查明，并指令判决书补记已服刑期。",
+    "mo_description": "被告使用多个伪造号码向妻子发送大量含性暴力威胁的短信，并教唆他人拍摄受保护女儿，还通过旧号码联系女儿。",
+    "mo_tags": [
+      "使用伪造号码发送威胁短信",
+      "教唆第三人拍摄受保护人",
+      "通过旧号码联系受保护人"
+    ],
+    "evidence": [
+      "警方调取的Appsverse数据记录显示短信链与被告手机号关联",
+      "证人证言及短信截图显示被告要求拍摄受保护女儿",
+      "女儿证言及通话记录显示被告用旧号码与其通话约72分钟",
+      "妻子证言及收据证明威胁短信造成恐惧并产生安保、治疗等支出"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 3871,
+        "end": 3944,
+        "quote": "The messages were received from over one hundred different phone numbers."
+      },
+      "mo_tags": [
+        {
+          "start": 3871,
+          "end": 3944,
+          "quote": "The messages were received from over one hundred different phone numbers."
+        },
+        {
+          "start": 5908,
+          "end": 5979,
+          "quote": "Mertz called him and asked him to take photographs of A.M. at the prom."
+        },
+        {
+          "start": 8135,
+          "end": 8201,
+          "quote": "A.M. called the number and spoke to Mertz for the next hour or so."
+        }
+      ],
+      "evidence": [
+        {
+          "start": 4319,
+          "end": 4416,
+          "quote": "The data records showed the text message chains were linked to\n\nMertz’s phone number as the user."
+        },
+        {
+          "start": 5908,
+          "end": 5979,
+          "quote": "Mertz called him and asked him to take photographs of A.M. at the prom."
+        },
+        {
+          "start": 8135,
+          "end": 8201,
+          "quote": "A.M. called the number and spoke to Mertz for the next hour or so."
+        },
+        {
+          "start": 8804,
+          "end": 8892,
+          "quote": "Catherine provided her\n\nAffidavit of Pecuniary Losses detailing her out-of-pocket losses"
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": []
+  },
+  {
+    "id": "eaba5e40acbdb65de2b82fb3294d7eaa9413157c327a2fcd427e5a99e208a300",
+    "case_number": "H053713",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，包含殴打、持枪等具体行为事实与审判证据经过，可用于案例学习。",
+    "title": "家庭暴力殴打及携带上膛枪支案",
+    "category": "暴力犯罪类",
+    "summary": "被告因与同居女友争执，抓其手臂、在卫生间击打其面部致牙齿脱落和眼部淤青，另在车内携带上膛手枪。陪审团认定简单殴打、可能造成重大身体伤害的袭击、对同居者造成身体伤害及携带上膛枪支成立。上诉法院认定原判仅中止执行而非中止宣判，但未对两项轻罪宣判，且两项重罪基于同一行为应依第654条中止其一，故撤销判决并发回对四项罪名重新量刑。",
+    "mo_description": "被告在卧室抓住欲离开的女友手臂，跟随至卫生间，用手多次击打其面部，致牙齿脱落、眼部淤青。",
+    "mo_tags": [
+      "抓手臂阻止离开",
+      "跟随至卫生间",
+      "用手击打面部"
+    ],
+    "evidence": [
+      "女友证言：被告推搡并跟随至卫生间，多次击打其面部。",
+      "警官证言：女友左眼下方淤青肿胀，上牙龈缺牙，左上臂有淤青。",
+      "警方在车内黑色挎包中查获上膛手枪，登记在被告名下且其无隐蔽携枪许可。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 2004,
+        "end": 2121,
+        "quote": "Anderson grabbed her by the arm. D.B. eventually left the room and went to the\nbathroom, where Anderson followed her."
+      },
+      "mo_tags": [
+        {
+          "start": 2004,
+          "end": 2035,
+          "quote": "Anderson grabbed her by the arm"
+        },
+        {
+          "start": 2093,
+          "end": 2120,
+          "quote": "where Anderson followed her"
+        },
+        {
+          "start": 2169,
+          "end": 2202,
+          "quote": "hit her in the face with his hand"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 2588,
+          "end": 2754,
+          "quote": "D.B. told the officers that\nAnderson had pushed her as she attempted to leave the bedroom, then followed her to the\nbathroom and “hit” her in the face multiple times."
+        },
+        {
+          "start": 2359,
+          "end": 2468,
+          "quote": "“The\nmost visible and prominent one was some pronounced bruising and swelling under and\naround her left eye.”"
+        },
+        {
+          "start": 3198,
+          "end": 3326,
+          "quote": "Inside the bag was a\nloaded handgun. The gun was registered to Anderson, who did not have a permit to carry\na concealed firearm."
+        }
+      ]
+    },
+    "unmatched": 0,
+    "review": [
+      "核对涉枪主类"
+    ]
+  },
+  {
+    "id": "d7b7ce91a144d05fcadde81b48a31992eb6213a4c624ba80c66f6f7cbb48b56f",
+    "case_number": "26-3223",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事量刑上诉，包含入室盗窃、查获枪支、DNA证据及量刑加重情节的具体事实与证据经过，可用于案例学习。",
+    "title": "重罪犯非法持有枪支及量刑上诉案",
+    "category": "危害公共安全类",
+    "summary": "被告作为重罪犯认罪非法持有四支枪支，警方在其住所阁楼查获枪支。法院认定其中两支系被告入室盗窃所得，适用被盗枪支及关联另一重罪两项加重情节，判处120个月监禁。被告上诉主张证据不可靠，上诉法院认定地区法院未明显错误，维持原判。",
+    "mo_description": "被告入室盗窃，从受害者家中壁橱窃取多支枪支及一袋弹药，现场留有带其DNA的撬棍；警方在其住所阁楼查获四支枪支。",
+    "mo_tags": [
+      "入室盗窃",
+      "窃取枪支弹药",
+      "使用撬棍"
+    ],
+    "evidence": [
+      "受害者指认：通过照片将查获的Ranger步枪和JC Higgins霰弹枪认作被盗枪支，但枪支无序列号。",
+      "DNA鉴定：撬棍上检出被告DNA。",
+      "调查警官证言：印证量刑前报告所载事实。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 855,
+        "end": 898,
+        "quote": "stole two of\nthe firearms during a burglary"
+      },
+      "mo_tags": [
+        {
+          "start": 890,
+          "end": 898,
+          "quote": "burglary"
+        },
+        {
+          "start": 855,
+          "end": 860,
+          "quote": "stole"
+        },
+        {
+          "start": 1655,
+          "end": 1662,
+          "quote": "crowbar"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 1730,
+          "end": 1821,
+          "quote": "the victim identified the Ranger rifle and the JC Higgins shotgun as two of his stolen guns"
+        },
+        {
+          "start": 1823,
+          "end": 1865,
+          "quote": "Rieger’s DNA was also found on the crowbar"
+        },
+        {
+          "start": 4770,
+          "end": 4847,
+          "quote": "an investigating officer’s testimony, which corroborated\nthe facts in the PSR"
+        }
+      ]
+    },
+    "unmatched": 1,
+    "review": [
+      "已剔除 1 项未匹配引用",
+      "证据3需核对关联性",
+      "核对涉枪主类"
+    ]
+  },
+  {
+    "id": "2472fb7faa1cb2f91b89857c26436be89767bfcb1261c3eb700589c12cfd9d3b",
+    "case_number": "60201-6",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，包含酒驾致乘客死亡的具体事实、事故重建证据及证人证言，可用于案例学习。",
+    "title": "酒后驾车致乘客死亡交通肇事案",
+    "category": "道路交通犯罪类",
+    "summary": "被告饮酒后驾车失控撞树，乘客被甩出车外当场死亡。陪审团认定被告酒后驾驶构成交通肇事罪，法院判处监禁并驳回其证据不足、检方不当言论及律师无效辩护等上诉理由，维持原判。",
+    "mo_description": "被告饮酒后驾车，超速行驶至坡顶时失控撞树，乘客被甩出车外当场死亡。",
+    "mo_tags": [
+      "饮酒后驾车",
+      "超速行驶",
+      "失控撞树"
+    ],
+    "evidence": [
+      "血液检测显示被告血液酒精浓度为0.11。",
+      "事故重建专家证言：车辆撞树后旋转并二次撞击，气囊弹出前五秒车速83英里/小时，限速40英里/小时。",
+      "酒吧顾客证言：看到另一男子驾车快速离开，方向与被告一致，20至30分钟后返回且面色苍白。",
+      "路过者证言：事故现场附近有一辆深色皮卡快速驶离，但未能看清司机、车牌或车辆颜色。",
+      "辩方事故重建专家证言：认为州方专家未考虑现场轮胎痕迹等证据，支持被告所称另有车辆在场。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1247,
+        "end": 1316,
+        "quote": "Ivie lost control of her car and crashed. Bauer was killed instantly."
+      },
+      "mo_tags": [
+        {
+          "start": 339,
+          "end": 365,
+          "quote": "drove her car off the road"
+        },
+        {
+          "start": 6325,
+          "end": 6380,
+          "quote": "driving 83 mph five seconds before the airbags deployed"
+        },
+        {
+          "start": 4962,
+          "end": 4991,
+          "quote": "Ivie lost control and crashed"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 5193,
+          "end": 5249,
+          "quote": "it tested at a blood alcohol concentration (BAC) of 0.11"
+        },
+        {
+          "start": 6317,
+          "end": 6380,
+          "quote": "she was driving 83 mph five seconds before the airbags deployed"
+        },
+        {
+          "start": 7663,
+          "end": 7745,
+          "quote": "Vieselmeyer was “taking off really fast like he was, you know, catching\nsomebody.”"
+        },
+        {
+          "start": 8258,
+          "end": 8335,
+          "quote": "The\nother vehicle was a “darker-colored pickup” that sped away from the scene"
+        },
+        {
+          "start": 8669,
+          "end": 8769,
+          "quote": "Luker believed that\nDeputy Condreay failed to account for tire marks and other evidence at the scene"
+        }
+      ]
+    },
+    "unmatched": 1,
+    "review": [
+      "已剔除 1 项未匹配引用"
+    ]
+  },
+  {
+    "id": "91da48724694130318edb0bace67b7bf8e1eb9b0b98539db17ebfb5d067e6b1c",
+    "case_number": "61174-1",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉文书，包含高速追逐的具体行为事实及量刑情节，可用于案例学习。",
+    "title": "逃避警车追捕与鲁莽驾驶案",
+    "category": "道路交通犯罪类",
+    "summary": "被告因逃避警车追捕和鲁莽驾驶被定罪，量刑时辩护律师未主张两项罪名属同一犯罪行为，构成无效辩护；上诉法院接受检方让步，撤销原判发回重新量刑。",
+    "mo_description": null,
+    "mo_tags": [
+      "鲁莽驾驶"
+    ],
+    "evidence": [],
+    "refs": {
+      "mo_description": null,
+      "mo_tags": [
+        {
+          "start": 451,
+          "end": 467,
+          "quote": "reckless driving"
+        }
+      ],
+      "evidence": []
+    },
+    "unmatched": 2,
+    "review": [
+      "已剔除 2 项未匹配引用",
+      "手法描述为空"
+    ]
+  },
+  {
+    "id": "65f57cbb204ba63c48d862a463fd8898b24fa65c092392bc75b3e611126bb3c3",
+    "case_number": "278 MDA 2026",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事DUI上诉案件，包含警察观察到的具体驾驶行为、酒精气味、言语含糊等证据经过，可用于案例学习。",
+    "title": "醉酒驾驶及关联交通违法案",
+    "category": "道路交通犯罪类",
+    "summary": "被告在驾驶证被吊销期间驾驶车辆，被查获时车内有开封啤酒，言语迟缓含糊、双眼充血，站立摇晃并拒绝配合酒精测试。法院认定其醉酒驾驶等罪名成立，判处十二个月缓刑；上诉法院认为证据充分，维持原判。",
+    "mo_description": "被告在驾驶证被吊销期间驾驶车辆，在车道内左右摇摆；被拦停后拒绝配合酒精测试，并拒绝签署告知书。",
+    "mo_tags": [
+      "拒绝配合酒精测试"
+    ],
+    "evidence": [
+      "巡逻警员证言：车辆在车道内摇摆，被告言语迟缓含糊、双眼充血、站立摇晃，并拒绝配合测试。",
+      "另一警员随身摄像头视频：显示被告站立情况，未显示其摇晃。",
+      "现场物证：乘客侧地板上有开封的40盎司啤酒。"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 2713,
+        "end": 2781,
+        "quote": "Batty refused to comply,\nwhile “staring straight at” Officer Burris."
+      },
+      "mo_tags": [
+        {
+          "start": 2713,
+          "end": 2736,
+          "quote": "Batty refused to comply"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 10543,
+          "end": 10642,
+          "quote": "Officer Burris testified that he observed\nBatty swerving within his lane prior to the traffic stop."
+        },
+        {
+          "start": 3285,
+          "end": 3352,
+          "quote": "the footage from the other officer’s BWC did not\nshow Batty swaying"
+        },
+        {
+          "start": 1944,
+          "end": 2009,
+          "quote": "“observed an\nopen 40 ounce beer” on the passenger-side floorboard"
+        }
+      ]
+    },
+    "unmatched": 3,
+    "review": [
+      "已剔除 3 项未匹配引用"
+    ]
+  },
+  {
+    "id": "6f047816280e1358c87528235331e7188724ed160ec9ff927bff5fe850125d87",
+    "case_number": "645 EDA 2025",
+    "date": "2026-12-15",
+    "decision": "通过",
+    "reason": "本案为刑事上诉判决，详述了肇事逃逸致人死亡的具体行为事实、视频与手机定位等证据经过及量刑合并问题，可用于案例学习。",
+    "title": "交通肇事致人死亡逃逸及串谋毁灭证据案",
+    "category": "道路交通犯罪类",
+    "summary": "被告驾驶车辆高速撞死骑自行车者后逃离现场，未停车施救，并与他人串谋掩盖车辆损坏。陪审团认定交通肇事致人死亡、车辆杀人、过失杀人及串谋毁灭证据等罪成立。上诉法院维持定罪，但认定量刑合并错误，撤销判决并发回重新量刑。",
+    "mo_description": "被告高速驾驶车辆撞上自行车道内骑车人后未停车施救，继续高速逃离现场，并与他人串谋掩盖车辆损坏。",
+    "mo_tags": [
+      "高速驾驶车辆撞人",
+      "撞人后未停车施救",
+      "高速逃离现场",
+      "串谋掩盖车辆损坏"
+    ],
+    "evidence": [
+      "监控视频显示白色红条车辆高速接近骑车人并迅速驶离，撞击瞬间被遮挡",
+      "医疗检查证明死者颅骨骨折、颈动脉撕裂等严重伤情",
+      "车辆挡风玻璃检出死者DNA，车内车外检出被告指纹",
+      "测速摄像头记录同一车辆两次超速"
+    ],
+    "refs": {
+      "mo_description": {
+        "start": 1834,
+        "end": 1967,
+        "quote": "he\nwas struck by a vehicle travelling at a high rate of speed,\nwhich did not stop, but instead continued away at a high\nrate of speed"
+      },
+      "mo_tags": [
+        {
+          "start": 1841,
+          "end": 1895,
+          "quote": "struck by a vehicle travelling at a high rate of speed"
+        },
+        {
+          "start": 1903,
+          "end": 1915,
+          "quote": "did not stop"
+        },
+        {
+          "start": 1929,
+          "end": 1967,
+          "quote": "continued away at a high\nrate of speed"
+        },
+        {
+          "start": 17487,
+          "end": 17529,
+          "quote": "conspired to conceal damage to the\nvehicle"
+        }
+      ],
+      "evidence": [
+        {
+          "start": 2387,
+          "end": 2510,
+          "quote": "a white Camaro with a red\ncenter stripe approached him from behind at a high rate of\nspeed and drifted toward the bike lane"
+        },
+        {
+          "start": 5381,
+          "end": 5492,
+          "quote": "the bone of the skull to break\nin multiple areas, and the blood vessels surrounding the\nbrain to tear and bleed"
+        },
+        {
+          "start": 3389,
+          "end": 3482,
+          "quote": "DNA evidence identifying Decedent was\nrecovered from bits of organic tissue on the windshield"
+        },
+        {
+          "start": 4869,
+          "end": 4942,
+          "quote": "clocking the car’s speed at 61 MPH in a zone with a\nspeed limit of 40 MPH"
+        }
+      ]
+    },
+    "unmatched": 1,
+    "review": [
+      "已剔除 1 项未匹配引用"
+    ]
+  },
+  {
+    "id": "5b205170bc3c011f9c42fce98cdfac6b947a7d63a630b87165c42c4d2af69ed2",
+    "case_number": "2:22-cv-00642",
+    "date": "2026-12-14",
+    "decision": "非刑事",
+    "reason": "本案是证券集体诉讼和解的民事裁定，涉及未注册证券销售与类认证，并非刑事或少年违法案件。",
+    "review": []
+  },
+  {
+    "id": "1438c2c05f23af201a10223249ff305ec80b8b802767fe0a234ca4d65df5400a",
+    "case_number": "3:26-cv-03474",
+    "date": "2026-12-14",
+    "decision": "非刑事",
+    "reason": "本案是消费者集体诉讼的民事程序裁定，仅涉及起诉状形式问题，不属于刑事或少年违法案件。",
+    "review": []
+  },
+  {
+    "id": "b64e1ffe84e10a4981c553fd74e80cd95a3c964755d8535c79c905bf5777fe55",
+    "case_number": "3:26-cv-03384",
+    "date": "2026-12-14",
+    "decision": "非刑事",
+    "reason": "本案是商标注册撤销与宣告救济的民事诉讼，法院仅就起诉状形式问题作出裁定，不涉及刑事或少年违法事实。",
+    "review": []
+  },
+  {
+    "id": "53cef77445874311b90d6c142bf7636aa599af2a0b35e7614e70c28ccb9b96ee",
+    "case_number": "CVA26-001",
+    "date": "2026-12-16",
+    "decision": "非刑事",
+    "reason": "本案是关岛最高法院审理的安静产权与取消留置权的民事诉讼，虽提及破产及抚养费争议，但性质为民事案件，不属于刑事或少年违法案件。",
+    "review": []
+  },
+  {
+    "id": "af479775be162751330f5c9eb064c8e0e620e6f9ae51d7571bc1eb05be3e3b13",
+    "case_number": "Ind No. 71608/23|Appeal No. 7710|Case No. 2025-01555|",
+    "date": "2026-12-15",
+    "decision": "无有效案情",
+    "reason": "该文书仅为上诉裁定，仅载明维持原判及量刑不过重，未包含任何具体犯罪事实或证据经过。",
+    "review": []
+  },
+  {
+    "id": "9a1e838d73e40373323bafb8ed734bb60ff07f89e490b9899350396a5f6f088e",
+    "case_number": "Ind No. 1481/21|Appeal No. 7728|Case No. 2024-00545|",
+    "date": "2026-12-15",
+    "decision": "无有效案情",
+    "reason": "该文书仅为上诉裁定，仅载明维持原判及量刑不过重，未包含任何具体犯罪行为事实或证据经过。",
+    "review": []
+  },
+  {
+    "id": "5ba3c718e718c5c6d0d894456ac346eb3afc5268086689911b8e58965276570d",
+    "case_number": "Ind No. 73970/23 SCI No. 71500/24|Appeal No. 7693 7694|Case No. 2025-03977 2025-05447|",
+    "date": "2026-12-15",
+    "decision": "无有效案情",
+    "reason": "该文书仅为上诉裁定，确认原判并认定量刑不过重，未载明任何具体犯罪行为事实或证据经过。",
+    "review": []
+  },
+  {
+    "id": "66b6c2d2be0549267250fc33706433046d72a07fd0f9dde413ec755406667cf7",
+    "case_number": "Ind No. 72584/24|Appeal No. 7701|Case No. 2025-03249|",
+    "date": "2026-12-15",
+    "decision": "无有效案情",
+    "reason": "该文书仅为上诉裁定，确认连续刑期不过重并维持原判，未载明任何具体犯罪行为事实或证据经过。",
+    "review": []
+  }
+]

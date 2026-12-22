@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>案例学习库</title>
+<link rel="stylesheet" href="/static/library.css">
+<script src="/static/library.js?v=8" defer></script>
+</head>
+<body>
+<header><div><span class="eyebrow">CourtListener · 域外裁判文书</span><h1>案例学习库</h1></div><a href="/docs">接口文档</a></header>
+<main>
+<aside aria-label="数据概览">
+<h2>收录文书 <strong id="total">…</strong></h2>
+<div id="scope"></div>
+<h2>刑事案例类型</h2><div id="categories"></div>
+<h2>常用手法</h2><div id="tags" class="tags"></div>
+</aside>
+<section aria-labelledby="catalog-title">
+<details id="study">
+<summary>对比与学习记录 <span id="selection-count"></span></summary>
+<div id="study-selection"></div>
+<button id="run-compare" disabled>对比所选文书</button>
+<div id="compare-result" aria-live="polite"></div>
+<form id="topic-edit">
+<label>专题标题<input name="title" required maxlength="120"></label>
+<div class="tags"><button type="button" id="draft-topic" disabled>从所选案例生成草稿</button><button type="submit" id="save-topic" disabled>保存专题</button></div>
+<label>专题草稿<textarea name="content" rows="7" required maxlength="20000"></textarea></label>
+<div id="topic-sources"></div>
+</form>
+<p role="status" id="study-status"></p>
+<h3>已保存专题</h3><div id="saved-topics"></div>
+<h3>收藏与笔记</h3><div id="saved-notes"></div>
+</details>
+<h2 id="catalog-title">查案例</h2>
+<form id="filter">
+<div class="search"><label>描述案情、证据问题或输入案号<input name="q" type="search" maxlength="150" placeholder="例如：现场没拍到冲突，附近摄像头有用吗？"></label><button class="primary">查询</button></div>
+<div class="filters">
+<label>材料类型<select name="material_kind"><option value="">全部</option></select></label>
+<label>刑事类型<select name="category"><option value="">全部</option></select></label>
+<label>专题<select name="topic"><option value="">全部</option></select></label>
+<label>手法<select name="tag"><option value="">全部</option></select></label>
+<label>文书日期起<input name="date_from" type="date"></label>
+<label>文书日期止<input name="date_to" type="date"></label>
+<button type="reset">清除筛选</button>
+</div>
+</form>
+<p role="status" id="status"></p>
+<div id="items"></div>
+<nav aria-label="翻页"><button id="prev" disabled>上一页</button> <button id="next" disabled>下一页</button></nav>
+</section>
+</main>
+<dialog aria-labelledby="case-title">
+<form method="dialog"><button>关闭详情</button></form>
+<h2 id="case-title"></h2>
+<div id="detail"></div>
+</dialog>
+</body>
+</html>
